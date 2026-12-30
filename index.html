@@ -94,8 +94,8 @@ footer{border-top:1px solid #D5D9E0;padding-top:28px;padding-bottom:48px;font-si
       <div class="brand"><img src="ikona.png" alt="">JPOS</div>
       <h1>Pokladna zdarma pro živnostníky</h1>
       <p>Jednoduchá pokladna s EET 2.0 do telefonu i tabletu. Běží plynule i na starém Androidu, nemá reklamy a nemusíte se nikde registrovat.</p>
-      <p><a class="btn" href="JPOS.apk" download>Stáhnout JPOS</a></p>
-      <p class="small">Verze 1.3 · méně než 0,5 MB · Android 7.1 a novější<br>Bezplatný ukázkový projekt bez záruky. <a href="#podminky">Podmínky</a></p>
+      <p><a class="btn" href="https://github.com/tkdpub/jpos-app/releases/latest/download/JPOS.apk">Stáhnout JPOS</a></p>
+      <p class="small">Verze 1.3 · méně než 0,5 MB · Android 7.1 a novější<span id="pocet"></span><br>Bezplatný ukázkový projekt bez záruky. <a href="#podminky">Podmínky</a></p>
     </div>
     <div class="try">
       <div id="demo" class="demo" role="region" aria-label="Ukázka pokladny na vyzkoušení"><noscript><img src="pokladna.webp" width="540" height="1044" alt="Pokladna s produkty a košíkem"></noscript></div>
@@ -127,7 +127,7 @@ footer{border-top:1px solid #D5D9E0;padding-top:28px;padding-bottom:48px;font-si
   <section>
     <h2>Jak ji nainstalovat</h2>
     <ol>
-      <li>Na telefonu nebo tabletu klepněte na <a href="JPOS.apk" download>Stáhnout JPOS</a>.</li>
+      <li>Na telefonu nebo tabletu klepněte na <a href="https://github.com/tkdpub/jpos-app/releases/latest/download/JPOS.apk">Stáhnout JPOS</a>.</li>
       <li>Otevřete stažený soubor. Android se zeptá, jestli povolit instalaci z prohlížeče. Povolte ji.</li>
       <li>Průvodce načte údaje firmy podle IČO a pomůže s nastavením. Trvá to asi 3 minuty.</li>
       <li>Pro ostrou evidenci tržeb nahrajte pokladní certifikát z portálu MOJE daně a v aplikaci přepněte režim na Ostrý. Do té doby jsou tržby jen zkušební.</li>
@@ -151,7 +151,7 @@ footer{border-top:1px solid #D5D9E0;padding-top:28px;padding-bottom:48px;font-si
 <footer>
   <p>JPOS není aplikace Finanční správy a nesouvisí s projektem jPOS (jpos.org).</p>
   <p>Obsahuje části pod licencí MIT: react-native-sunmi-inner-printer (© 2017 januslo) a QR Code generator library (© Project Nayuki). Celé znění je v aplikaci v Nastavení → O aplikaci.</p>
-  <p>Stránku hostuje GitHub, který může zaznamenávat technické údaje o návštěvě, například IP adresu.</p>
+  <p>Stránku i soubor ke stažení hostuje GitHub, který může zaznamenávat technické údaje o návštěvě, například IP adresu. Nám ukazuje jen celkový počet stažení.</p>
 </footer>
 <script>
 (function(){
@@ -192,6 +192,11 @@ else if(c==='new'){v='pos';cat=0}
 draw(e.detail===0?a:'')});
 draw();
 })();
+</script>
+<script>
+fetch('https://api.github.com/repos/tkdpub/jpos-app/releases?per_page=100').then(function(r){return r.ok?r.json():Promise.reject()}).then(function(l){
+var n=0;l.forEach(function(v){v.assets.forEach(function(a){if(a.name==='JPOS.apk')n+=a.download_count})});
+document.getElementById('pocet').textContent=' · Staženo '+n.toLocaleString('cs-CZ')+'×'}).catch(function(){});
 </script>
 </body>
 </html>
