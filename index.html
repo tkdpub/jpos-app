@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>JPOS – pokladna zdarma pro živnostníky</title>
+<meta name="description" content="Lehká pokladna s EET 2.0 pro Android. Zdarma, bez reklam a bez registrace. Data zůstávají ve vašem zařízení.">
+<link rel="icon" href="ikona.png">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#F4F5F7;color:#14181F;font:17px/1.55 Roboto,"Segoe UI",system-ui,sans-serif}
+main,footer{max-width:1040px;margin:0 auto;padding:0 20px}
+h1{font-size:clamp(34px,6vw,54px);line-height:1.08;letter-spacing:-.02em;margin:0 0 16px;text-wrap:balance}
+h2{font-size:28px;line-height:1.2;margin:0 0 18px;text-wrap:balance}
+p{margin:0 0 14px;max-width:62ch}
+a{color:#0B6E4F}
+a:focus-visible{outline:3px solid #14181F;outline-offset:3px;border-radius:6px}
+.hero{display:grid;grid-template-columns:1fr 300px;gap:48px;align-items:center;padding:56px 0 48px}
+.brand{display:flex;align-items:center;gap:14px;font-size:22px;font-weight:700;margin-bottom:28px}
+.brand img{width:56px;height:56px;border-radius:14px}
+.btn{display:inline-block;background:#0B6E4F;color:#fff;text-decoration:none;font-weight:700;font-size:20px;padding:17px 30px;border-radius:12px}
+.btn:hover{background:#095A41}
+.small{font-size:15px;color:#4B5563;margin-top:12px}
+.phone{width:100%;height:auto;display:block;border:1px solid #C3C8D1;border-radius:22px;background:#fff}
+section{padding:44px 0;border-top:1px solid #D5D9E0}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin:0}
+.shots figure{margin:0}
+.shots figcaption{margin-top:10px;font-weight:600}
+dl{display:grid;grid-template-columns:220px 1fr;gap:12px 28px;margin:0}
+dt{font-weight:700}
+dd{margin:0;color:#333B47}
+ol{margin:0;padding-left:24px;max-width:62ch}
+ol li{margin-bottom:10px;padding-left:6px}
+.note{background:#FFE2A8;color:#3F2300;border-radius:12px;padding:22px 24px}
+.note p:last-child{margin:0}
+.data{background:#0B6E4F;color:#fff;border-radius:12px;padding:28px 28px 16px;border:0;margin:0 0 44px}
+footer{border-top:1px solid #D5D9E0;padding-top:28px;padding-bottom:48px;font-size:15px;color:#4B5563}
+@media(max-width:760px){.hero{grid-template-columns:1fr;gap:32px;padding-top:28px}.hero .phone{max-width:270px;margin:0 auto}.shots{grid-template-columns:1fr;justify-items:center}.shots figure{max-width:270px}dl{grid-template-columns:1fr;gap:2px}dd{margin-bottom:14px}.btn{display:block;text-align:center}}
+</style>
+</head>
+<body>
+<main>
+  <div class="hero">
+    <div>
+      <div class="brand"><img src="ikona.png" alt="">JPOS</div>
+      <h1>Pokladna zdarma pro živnostníky</h1>
+      <p>Jednoduchá pokladna s EET 2.0 do telefonu i tabletu. Běží plynule i na starém Androidu, nemá reklamy a nemusíte se nikde registrovat.</p>
+      <p><a class="btn" href="JPOS.apk" download>Stáhnout JPOS</a></p>
+      <p class="small">Verze 1.3 · méně než 0,5 MB · Android 7.1 a novější<br>Bezplatný ukázkový projekt bez záruky. <a href="#podminky">Podmínky</a></p>
+    </div>
+    <img class="phone" src="pokladna.webp" width="540" height="1044" alt="Pokladna s produkty a košíkem za 190 Kč">
+  </div>
+
+  <section>
+    <h2>Od prodeje po uzávěrku</h2>
+    <div class="shots">
+      <figure><img class="phone" src="platba.webp" width="540" height="1044" loading="lazy" alt="Platba hotově, vrátit 10 Kč"><figcaption>Platba a kolik vrátit</figcaption></figure>
+      <figure><img class="phone" src="uctenky.webp" width="540" height="1044" loading="lazy" alt="Seznam účtenek s barevným stavem EET"><figcaption>U každé účtenky vidíte, jestli odešla do EET</figcaption></figure>
+      <figure><img class="phone" src="trzby.webp" width="540" height="1044" loading="lazy" alt="Přehled tržeb za týden s grafem"><figcaption>Tržby, graf a nejprodávanější zboží</figcaption></figure>
+    </div>
+  </section>
+
+  <section>
+    <h2>Co umí</h2>
+    <dl>
+      <dt>Platby</dt><dd>Hotově, kartou na vašem terminálu a QR kódem přímo z displeje.</dd>
+      <dt>Evidence tržeb</dt><dd>Odesílání do EET 2.0. Při výpadku internetu prodáváte dál a tržby se odešlou později samy.</dd>
+      <dt>Víc IČO</dt><dd>Jedna pokladna pro víc podnikatelů, třeba v salonu. Každý má vlastní tržby, certifikát i PIN.</dd>
+      <dt>Produkty a sklad</dt><dd>Kategorie, čárové kódy, hlídání zásob. U kávy nebo služeb sklad vypnete.</dd>
+      <dt>Účtenky</dt><dd>E-mail, PDF a tisk na tiskárně Sunmi nebo přes Bluetooth (tisk je zatím ve zkušební fázi). Vzhled si upravíte.</dd>
+      <dt>Provoz</dt><dd>Slevy, storno, odložené účty, denní uzávěrka, export pro účetní a záloha.</dd>
+    </dl>
+  </section>
+
+  <section>
+    <h2>Jak ji nainstalovat</h2>
+    <ol>
+      <li>Na telefonu nebo tabletu klepněte na <a href="JPOS.apk" download>Stáhnout JPOS</a>.</li>
+      <li>Otevřete stažený soubor. Android se zeptá, jestli povolit instalaci z prohlížeče. Povolte ji.</li>
+      <li>Průvodce načte údaje firmy podle IČO a pomůže s nastavením. Trvá to asi 3 minuty.</li>
+      <li>Pro ostrou evidenci tržeb nahrajte pokladní certifikát z portálu MOJE daně a v aplikaci přepněte režim na Ostrý. Do té doby jsou tržby jen zkušební.</li>
+    </ol>
+  </section>
+
+  <section id="podminky">
+    <h2>Než začnete</h2>
+    <div class="note">
+      <p><strong>JPOS je bezplatný ukázkový projekt a za nic neručíme.</strong> Používáte ho na vlastní odpovědnost, tak jak je a bez jakékoli záruky. Autor neodpovídá za správnost aplikace ani za škody, ztrátu dat nebo pokuty, které by při používání vznikly.</p>
+      <p>Za správné údaje a splnění evidence tržeb odpovídá podnikatel. Kontrolujte v aplikaci, že se tržby odesílají, a pravidelně zálohujte.</p>
+    </div>
+  </section>
+
+  <div class="data" id="soukromi">
+    <h2>Vaše data nevidíme a neuchováváme</h2>
+    <p>Všechno zůstává v zařízení, na které si aplikaci nainstalujete. Nemáme žádný server, účty, reklamy ani sledování.</p>
+    <p>Aplikace se připojuje ven, jen když to sami zapnete nebo spustíte: tržby posílá Finanční správě, IČO hledá v rejstříku ARES a platby může ověřit u Fio banky. E-maily a zálohy odesíláte sami.</p>
+  </div>
+</main>
+<footer>
+  <p>JPOS není aplikace Finanční správy a nesouvisí s projektem jPOS (jpos.org).</p>
+  <p>Obsahuje části pod licencí MIT: react-native-sunmi-inner-printer (© 2017 januslo) a QR Code generator library (© Project Nayuki). Celé znění je v aplikaci v Nastavení → O aplikaci.</p>
+  <p>Stránku hostuje GitHub, který může zaznamenávat technické údaje o návštěvě, například IP adresu.</p>
+</footer>
+</body>
+</html>
